@@ -1,0 +1,11 @@
+node_modules
+.pnpm-store
+.turbo
+
+apps/*/dist
+packages/*/dist
+
+*.tsbuildinfo
+.env
+apps/server/data
+apps/server/logs
